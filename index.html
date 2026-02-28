@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PPL Underarm Tournament</title>
+    <meta
+      name="description"
+      content="Official landing page for the PPL Underarm Cricket Tournament – registrations, schedule, teams, and live updates."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="logo">
+          <span class="logo-mark">PPL</span>
+          <span class="logo-text">Underarm League</span>
+        </div>
+
+        <nav class="nav" id="nav">
+          <button
+            class="nav-toggle"
+            id="navToggle"
+            aria-label="Toggle navigation"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <ul class="nav-links" id="navLinks">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#schedule">Schedule</a></li>
+            <li><a href="#teams">Teams</a></li>
+            <li><a href="#rules">Rules</a></li>
+            <li><a href="#register">Register</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section id="hero" class="hero">
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <p class="eyebrow">Season 2026 • Underarm Cricket</p>
+            <h1>PPL Underarm Tournament</h1>
+            <p class="hero-subtitle">
+              Fast-paced underarm cricket, packed crowds, and fierce local
+              rivalries. Bring your squad and compete for the PPL crown.
+            </p>
+
+            <div class="hero-cta">
+              <a href="#register" class="btn primary">Register Your Team</a>
+              <a href="#schedule" class="btn ghost">View Match Schedule</a>
+            </div>
+
+            <div class="hero-meta">
+              <div class="meta-item">
+                <span class="meta-label">Start Date</span>
+                <span class="meta-value">April 12, 2026</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Venue</span>
+                <span class="meta-value">PPL Arena Ground</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Teams</span>
+                <span class="meta-value">24 Squads</span>
+              </div>
+            </div>
+
+            <div class="countdown" id="countdown">
+              <div class="countdown-item">
+                <span class="countdown-number" id="days">00</span>
+                <span class="countdown-label">Days</span>
+              </div>
+              <div class="countdown-item">
+                <span class="countdown-number" id="hours">00</span>
+                <span class="countdown-label">Hours</span>
+              </div>
+              <div class="countdown-item">
+                <span class="countdown-number" id="minutes">00</span>
+                <span class="countdown-label">Minutes</span>
+              </div>
+              <div class="countdown-item">
+                <span class="countdown-number" id="seconds">00</span>
+                <span class="countdown-label">Seconds</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="card card-primary">
+              <h3>Night Cricket Fever</h3>
+              <p>LED floodlights • Live DJ • Food stalls</p>
+            </div>
+            <div class="card card-secondary">
+              <h3>Prize Pool</h3>
+              <p>Champions, Runners-up, Best Batsman, Best Bowler &amp; MVP</p>
+            </div>
+            <div class="hero-stat-grid">
+              <div class="hero-stat">
+                <span class="hero-stat-number">40+</span>
+                <span class="hero-stat-label">Matches</span>
+              </div>
+              <div class="hero-stat">
+                <span class="hero-stat-number">8</span>
+                <span class="hero-stat-label">Players / Team</span>
+              </div>
+              <div class="hero-stat">
+                <span class="hero-stat-number">6</span>
+                <span class="hero-stat-label">Overs / Side</span>
+              </div>
+              <div class="hero-stat">
+                <span class="hero-stat-number">1</span>
+                <span class="hero-stat-label">Champion</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="section about">
+        <div class="container">
+          <div class="section-header">
+            <h2>About the Tournament</h2>
+            <p>
+              The PPL Underarm Tournament is a community-driven, high-intensity
+              underarm cricket league designed for players of all ages and
+              skill levels.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-card">
+              <h3>Format</h3>
+              <p>
+                League + Knockout format with 4 groups. Top 2 from each group
+                progress to the quarter-finals, followed by semis and a grand
+                finale.
+              </p>
+            </div>
+            <div class="about-card">
+              <h3>Underarm Rules</h3>
+              <p>
+                Strict underarm bowling only, powerplay overs, and fielding
+                restrictions to keep games exciting yet fair.
+              </p>
+            </div>
+            <div class="about-card">
+              <h3>Facilities</h3>
+              <p>
+                Quality underarm-friendly pitch, LED lighting, live scoring,
+                commentary box, and refreshments for players and fans.
+              </p>
+            </div>
+            <div class="about-card">
+              <h3>Spirit of the Game</h3>
+              <p>
+                Umpire decisions are final. We encourage fair play, respect, and
+                a fun, competitive environment for everyone.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCHEDULE -->
+      <section id="schedule" class="section schedule">
+        <div class="container">
+          <div class="section-header">
+            <h2>Match Schedule</h2>
+            <p>
+              Sample schedule – actual fixtures will be shared with team
+              captains before kickoff.
+            </p>
+          </div>
+
+          <div class="schedule-filters">
+            <button class="chip chip-active" data-day="all">All</button>
+            <button class="chip" data-day="day1">Day 1</button>
+            <button class="chip" data-day="day2">Day 2</button>
+            <button class="chip" data-day="finals">Finals</button>
+          </div>
+
+          <div class="schedule-grid" id="scheduleGrid">
+            <article class="schedule-card" data-day="day1">
+              <div class="schedule-time">Day 1 • 5:00 PM</div>
+              <h3>Opening Match</h3>
+              <p>PPL Strikers vs. Downtown Warriors</p>
+              <span class="tag">Group A</span>
+            </article>
+
+            <article class="schedule-card" data-day="day1">
+              <div class="schedule-time">Day 1 • 7:00 PM</div>
+              <h3>Night Clash</h3>
+              <p>Boundary Kings vs. Gully Gladiators</p>
+              <span class="tag">Group B</span>
+            </article>
+
+            <article class="schedule-card" data-day="day2">
+              <div class="schedule-time">Day 2 • 6:00 PM</div>
+              <h3>Derby Rivalry</h3>
+              <p>Street Smashers vs. Tape Ball Titans</p>
+              <span class="tag">Group C</span>
+            </article>
+
+            <article class="schedule-card" data-day="day2">
+              <div class="schedule-time">Day 2 • 8:00 PM</div>
+              <h3>Late Night Thriller</h3>
+              <p>Night Ninjas vs. Fine Leg Flyers</p>
+              <span class="tag">Group D</span>
+            </article>
+
+            <article class="schedule-card" data-day="finals">
+              <div class="schedule-time">Finals Night • 7:30 PM</div>
+              <h3>Grand Finale</h3>
+              <p>Winner SF 1 vs. Winner SF 2</p>
+              <span class="tag tag-accent">Final</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- TEAMS -->
+      <section id="teams" class="section teams">
+        <div class="container">
+          <div class="section-header">
+            <h2>Featured Teams</h2>
+            <p>
+              A glimpse of some of the squads that light up every PPL season.
+            </p>
+          </div>
+
+          <div class="teams-grid">
+            <article class="team-card">
+              <h3>Pohaddi Warriors</h3>
+              <p>Known for explosive batting and sharp fielding.</p>
+              <ul>
+                <li>Captain: Samar Ahmad</li>
+                <li>Key Player: Aman "Finisher" Ahmad </li>
+              </ul>
+            </article>
+
+            <article class="team-card">
+              <h3>Gully Gladiators</h3>
+              <p>Street-cricket masters with fearless bowling attacks.</p>
+              <ul>
+                <li>Captain: Imran Khan</li>
+                <li>Key Player: Nikhil "Yorker" Singh</li>
+              </ul>
+            </article>
+
+            <article class="team-card">
+              <h3>Bhawandai Eleven</h3>
+              <p>Specialists in high-pressure night matches.</p>
+              <ul>
+                <li>Captain: Md Aquib</li>
+                <li>Key Player: Sameer "Radar" Rao</li>
+              </ul>
+            </article>
+
+            <article class="team-card">
+              <h3>Phantom Boyz</h3>
+              <p>Big hitters who love clearing the ropes.</p>
+              <ul>
+                <li>Captain: Md Iftekhar</li>
+                <li>Key Player: Aditya "Hammer" Mehta</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- RULES -->
+      <section id="rules" class="section rules">
+        <div class="container">
+          <div class="section-header">
+            <h2>Key Rules &amp; Regulations</h2>
+            <p>Short overview of important rules for PPL underarm cricket.</p>
+          </div>
+
+          <div class="rules-grid">
+            <div class="rules-column">
+              <h3>Match Rules</h3>
+              <ul>
+                <li>6 overs per side in league stages.</li>
+                <li>Strict underarm bowling only – no throwing.</li>
+                <li>Maximum 2 overs per bowler.</li>
+                <li>Powerplay: first 2 overs – max 3 fielders outside circle.</li>
+                <li>Wide and no-ball penalized with 1 run + extra ball.</li>
+              </ul>
+            </div>
+            <div class="rules-column">
+              <h3>Team &amp; Conduct</h3>
+              <ul>
+                <li>Squad of 10 players (8 playing + 2 substitutes).</li>
+                <li>All players must wear proper sports shoes.</li>
+                <li>No abusive language or aggressive behavior.</li>
+                <li>Umpire decisions are final and binding.</li>
+                <li>Teams must report 30 minutes before their match.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- REGISTRATION -->
+      <section id="register" class="section register">
+        <div class="container">
+          <div class="section-header">
+            <h2>Register Your Team</h2>
+            <p>
+              Fill in your team details and we’ll contact you with payment and
+              confirmation information.
+            </p>
+          </div>
+
+          <div class="register-grid">
+            <form id="registrationForm" class="card form-card" novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="teamName">Team Name</label>
+                  <input
+                    type="text"
+                    id="teamName"
+                    name="teamName"
+                    placeholder="Enter team name"
+                    required
+                  />
+                  <small class="error-message"></small>
+                </div>
+                <div class="form-field">
+                  <label for="captainName">Captain Name</label>
+                  <input
+                    type="text"
+                    id="captainName"
+                    name="captainName"
+                    placeholder="Enter captain name"
+                    required
+                  />
+                  <small class="error-message"></small>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="phone">Contact Number</label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="10-digit mobile number"
+                    required
+                  />
+                  <small class="error-message"></small>
+                </div>
+                <div class="form-field">
+                  <label for="email">Email</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="you@example.com"
+                    required
+                  />
+                  <small class="error-message"></small>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="players">Approx. Squad Size</label>
+                  <select id="players" name="players" required>
+                    <option value="">Select</option>
+                    <option value="8">8 Players</option>
+                    <option value="9">9 Players</option>
+                    <option value="10">10 Players</option>
+                  </select>
+                  <small class="error-message"></small>
+                </div>
+                <div class="form-field">
+                  <label for="city">Area / Locality</label>
+                  <input
+                    type="text"
+                    id="city"
+                    name="city"
+                    placeholder="Your area or locality"
+                    required
+                  />
+                  <small class="error-message"></small>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="notes">Additional Notes (optional)</label>
+                <textarea
+                  id="notes"
+                  name="notes"
+                  rows="3"
+                  placeholder="Mention preferred time slots, special requests, etc."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn primary full-width">
+                Submit Registration
+              </button>
+
+              <p class="form-footnote">
+                By submitting, you agree to follow all tournament rules and
+                respect officials’ decisions.
+              </p>
+            </form>
+
+            <aside class="card info-card">
+              <h3>Entry Details</h3>
+              <ul class="info-list">
+                <li>
+                  <span>Entry Fee</span>
+                  <span>₹2,500 per team</span>
+                </li>
+                <li>
+                  <span>Last Date</span>
+                  <span>March 25, 2026</span>
+                </li>
+                <li>
+                  <span>Ground</span>
+                  <span>PPL Arena Ground</span>
+                </li>
+                <li>
+                  <span>Match Days</span>
+                  <span>Fri, Sat &amp; Sun Evenings</span>
+                </li>
+              </ul>
+              <p class="info-note">
+                After you register, our organizing team will contact you on
+                WhatsApp/Call to confirm your slot and share payment details.
+              </p>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- GALLERY -->
+      <section id="gallery" class="section gallery">
+        <div class="container">
+          <div class="section-header">
+            <h2>Previous Season Highlights</h2>
+            <p>Some moments from the last PPL Underarm Tournament.</p>
+          </div>
+
+          <div class="gallery-grid">
+            <div class="gallery-item">
+              <div class="gallery-placeholder">
+                <span>Floodlit Night Match</span>
+              </div>
+            </div>
+            <div class="gallery-item">
+              <div class="gallery-placeholder">
+                <span>Winning Celebration</span>
+              </div>
+            </div>
+            <div class="gallery-item">
+              <div class="gallery-placeholder">
+                <span>Best Bowler Award</span>
+              </div>
+            </div>
+            <div class="gallery-item">
+              <div class="gallery-placeholder">
+                <span>Power Hitting Moments</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="section faq">
+        <div class="container">
+          <div class="section-header">
+            <h2>Frequently Asked Questions</h2>
+            <p>Quick answers to common questions about PPL Underarm.</p>
+          </div>
+
+          <div class="faq-list" id="faqList">
+            <article class="faq-item">
+              <button class="faq-question">
+                Do all players need to be from the same area?
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  No, you can form a team with players from different areas.
+                  However, please ensure all details are correctly shared with
+                  the organizers.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button class="faq-question">
+                What kind of shoes are allowed?
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Only non-marking sports shoes or turf shoes are allowed on the
+                  ground. No spikes or studs are permitted.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button class="faq-question">
+                How will we get our match timings?
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Once registrations close, fixtures and timings will be shared
+                  with team captains via WhatsApp and email.
+                </p>
+              </div>
+            </article>
+
+            <article class="faq-item">
+              <button class="faq-question">
+                Is there any refund policy?
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Entry fees are non-refundable after fixtures are announced,
+                  except in case of tournament cancellation by organizers.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <div class="logo">
+            <span class="logo-mark">PPL</span>
+            <span class="logo-text">Underarm League</span>
+          </div>
+          <p>Community cricket, underarm style. See you under the lights.</p>
+        </div>
+
+        <div class="footer-columns">
+          <div class="footer-column">
+            <h4>Contact</h4>
+            <ul>
+              <li>Organizer: PPL Sports Committee</li>
+              <li>Phone: +91-98765-43210</li>
+              <li>Email: pplunderarm@example.com</li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4>Follow</h4>
+            <ul>
+              <li>Instagram: @ppl_underarm</li>
+              <li>Facebook: /pplunderarm</li>
+              <li>YouTube: PPL Underarm League</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <span>&copy; 2026 PPL Underarm Tournament. All rights reserved.</span>
+          <span>Designed with ❤️ for cricket lovers.</span>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
