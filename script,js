@@ -1,0 +1,189 @@
+// Mobile navigation toggle
+const navToggle = document.getElementById("navToggle");
+const nav = document.getElementById("nav");
+const navLinks = document.getElementById("navLinks");
+
+if (navToggle && nav && navLinks) {
+  navToggle.addEventListener("click", () => {
+    nav.classList.toggle("nav-open");
+  });
+
+  navLinks.addEventListener("click", (event) => {
+    if (event.target.tagName === "A") {
+      nav.classList.remove("nav-open");
+    }
+  });
+}
+
+// Smooth scroll for anchor links
+document.addEventListener("click", (event) => {
+  const target = event.target;
+  if (!(target instanceof HTMLElement)) return;
+  if (target.tagName === "A" && target.getAttribute("href")?.startsWith("#")) {
+    const id = target.getAttribute("href").slice(1);
+    const section = document.getElementById(id);
+    if (section) {
+      event.preventDefault();
+      const offsetTop = section.getBoundingClientRect().top + window.scrollY - 72;
+      window.scrollTo({ top: offsetTop, behavior: "smooth" });
+    }
+  }
+});
+
+// Countdown to tournament start
+const targetDate = new Date("2026-04-12T17:00:00");
+const daysEl = document.getElementById("days");
+const hoursEl = document.getElementById("hours");
+const minutesEl = document.getElementById("minutes");
+const secondsEl = document.getElementById("seconds");
+
+function updateCountdown() {
+  if (!daysEl || !hoursEl || !minutesEl || !secondsEl) return;
+
+  const now = new Date();
+  const diff = targetDate.getTime() - now.getTime();
+
+  if (diff <= 0) {
+    daysEl.textContent = "00";
+    hoursEl.textContent = "00";
+    minutesEl.textContent = "00";
+    secondsEl.textContent = "00";
+    return;
+  }
+
+  const seconds = Math.floor(diff / 1000) % 60;
+  const minutes = Math.floor(diff / (1000 * 60)) % 60;
+  const hours = Math.floor(diff / (1000 * 60 * 60)) % 24;
+  const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+
+  daysEl.textContent = String(days).padStart(2, "0");
+  hoursEl.textContent = String(hours).padStart(2, "0");
+  minutesEl.textContent = String(minutes).padStart(2, "0");
+  secondsEl.textContent = String(seconds).padStart(2, "0");
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+// Schedule filters
+const filterButtons = document.querySelectorAll<HTMLButtonElement>(
+  ".schedule-filters .chip"
+);
+const scheduleCards = document.querySelectorAll<HTMLElement>(".schedule-card");
+
+filterButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    const selectedDay = button.dataset.day || "all";
+
+    filterButtons.forEach((btn) => btn.classList.remove("chip-active"));
+    button.classList.add("chip-active");
+
+    scheduleCards.forEach((card) => {
+      const cardDay = card.dataset.day || "all";
+      if (selectedDay === "all" || cardDay === selectedDay) {
+        card.style.display = "";
+      } else {
+        card.style.display = "none";
+      }
+    });
+  });
+});
+
+// FAQ accordion
+const faqItems = document.querySelectorAll<HTMLElement>(".faq-item");
+
+faqItems.forEach((item) => {
+  const question = item.querySelector<HTMLButtonElement>(".faq-question");
+  if (!question) return;
+
+  question.addEventListener("click", () => {
+    const isOpen = item.classList.contains("open");
+    faqItems.forEach((it) => it.classList.remove("open"));
+    if (!isOpen) {
+      item.classList.add("open");
+    }
+  });
+});
+
+// Registration form validation + toast
+const registrationForm = document.getElementById(
+  "registrationForm"
+) as HTMLFormElement | null;
+const toast = document.getElementById("toast");
+
+function showToast(message: string) {
+  if (!toast) return;
+  toast.textContent = message;
+  toast.classList.add("show");
+  setTimeout(() => {
+    toast.classList.remove("show");
+  }, 3200);
+}
+
+if (registrationForm) {
+  registrationForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    let isValid = true;
+    const requiredFields = [
+      "teamName",
+      "captainName",
+      "phone",
+      "email",
+      "players",
+      "city",
+    ];
+
+    requiredFields.forEach((name) => {
+      const field = registrationForm.querySelector<HTMLInputElement | HTMLSelectElement>(
+        `[name="${name}"]`
+      );
+      if (!field) return;
+      const wrapper = field.closest<HTMLElement>(".form-field");
+      const error = wrapper?.querySelector<HTMLElement>(".error-message");
+
+      if (wrapper) {
+        wrapper.classList.remove("error");
+      }
+      if (error) {
+        error.textContent = "";
+      }
+
+      const value = field.value.trim();
+      if (!value) {
+        isValid = false;
+        if (wrapper) {
+          wrapper.classList.add("error");
+        }
+        if (error) {
+          error.textContent = "This field is required.";
+        }
+      } else if (name === "phone" && !/^\d{10}$/.test(value)) {
+        isValid = false;
+        if (wrapper) {
+          wrapper.classList.add("error");
+        }
+        if (error) {
+          error.textContent = "Enter a valid 10-digit number.";
+        }
+      } else if (
+        name === "email" &&
+        !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)
+      ) {
+        isValid = false;
+        if (wrapper) {
+          wrapper.classList.add("error");
+        }
+        if (error) {
+          error.textContent = "Enter a valid email address.";
+        }
+      }
+    });
+
+    if (!isValid) return;
+
+    showToast("Registration submitted! We will contact you shortly.");
+    registrationForm.reset();
+  });
+}
+
